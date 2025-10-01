@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta content="script-src 'self' 'unsafe-eval'; object-src 'self'" http-equiv="Content-Security-Policy"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Confiar<div class="bienvenida-texto" id="bienvenida">Bienvenido, Jose Benjamin Benjamin</div></title>
+<link href="style.css" rel="stylesheet"/>
+<link href="manifest.json" rel="manifest"/>
+<link href="logo.png" rel="apple-touch-icon"/>
+<link href="favicon.ico" rel="icon" type="image/x-icon"/>
+</head>
+<body>
+<div id="loading-screen">
+<div class="checkmark">✓</div>
+<p>Sesión iniciada con éxito</p>
+</div>
+<div class="hidden" id="main-screen">
+<div class="header">
+<div class="header-left">
+<p class="title">Confiar</p>
+<p class="welcome">Bienvenido, Jose Benjamin Benjamin</p>
+</div>
+<div class="header-right">
+<img alt="Logo" class="logo" src="logo.png"/>
+</div>
+</div>
+<div class="body">
+<div class="total-box">
+<p class="total-text">Monto total adeudado (MXN)</p>
+<p class="total-amount">$15,000</p>
+<button class="pay-button" id="pay-now">Pagar ahora</button></div>
+
+</div>
+<div class="hidden" id="clabe-overlay">
+<div class="clabe-content">
+<p class="clabe-text">Para transferencias, favor de copiar y pegar la CLABE interbancaria</p>
+<div class="clabe-box">
+<p class="clabe-number">012180015771328192</p>
+</div>
+<button class="copy-button" id="copy-clabe">Copiar CLABE</button>
+</div>
+</div>
+<div class="dashboard">
+<div class="dash-item" id="inicio"><span class="dash-icon">🏠</span><p>Préstamo</p></div>
+<div class="dash-item" id="historial"><span class="dash-icon">📄</span><p>Mi préstamo</p></div>
+<div class="dash-item" id="cuenta"><span class="dash-icon">👤</span><p>Cuenta</p></div>
+</div>
+</div>
+<script src="app.js"></script>
+
+<div class="modal" id="clabeModal">
+<div class="modal-content">
+<p>Para transferencias, favor de copiar y pegar la CLABE interbancaria</p>
+<div class="clabe-box">012180015771328192</div>
+<button id="copyClabeBtn">Copiar CLABE</button>
+</div>
+</div>
+</body>
+</html>
